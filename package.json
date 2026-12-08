@@ -1,0 +1,25 @@
+{
+  "name": "jingjing2",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "@fontsource-variable/chivo-mono": "^5.2.5",
+    "@fontsource-variable/manrope": "^5.2.5",
+    "@phosphor-icons/react": "^2.1.7",
+    "motion": "^12.6.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.0",
+    "vite": "^6.2.0"
+  }
+}
